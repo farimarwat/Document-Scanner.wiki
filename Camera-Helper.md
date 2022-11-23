@@ -18,7 +18,7 @@ CameraActivity.setCameraListener(object :CameraListener{
     override fun onCaptureCompleted(list: List<Bitmap>) {
         // This method is called after successfully capture completed.
 		//For example, it is called after taking both sides of ID Card, 
-		//in case of taking botth sides (front, back)
+		//in case of taking both sides (front, back)
     }
 
     override fun onError(error: String) {
@@ -27,7 +27,7 @@ CameraActivity.setCameraListener(object :CameraListener{
 ```
 ### Setting Properties:
 
-This method is used to set Card size. There are three different sizes are already available but any one can pass a custom size e.g., ("1:1")
+1. This method is used to set Card size. There are three different sizes are already available but any one can pass a custom size e.g., ("1:1")
 Default Sizes:
 ```
 CameraActivity.ID_CARD_SQUARE
@@ -41,4 +41,24 @@ CameraActivity.setCardSize(CameraActivity.ID_CARD_DEFAULT)
 **Custom Example:**
 ```
 CameraActivity.setCardSize("9:16")
+```
+2. This method is used to determine if task is to take front and backside or single side.
+```
+CameraActivity.setIsDoubleSide(true) //Default is  true
+```
+3. To determine if task is to take cropped picture and show frame or not.
+```
+CameraActivity.setIsCropped(false) // Default is true
+```
+4. To set Frame borders.
+```
+CameraActivity.setRectBorder(drawable)
+```
+5. To change camera capture icon.
+```
+CameraActivity.setCaptureIcon(drawable)
+```
+6. To set camera switch icon.
+```
+CameraActivity.setSwitchIcon(drawable)
 ```
