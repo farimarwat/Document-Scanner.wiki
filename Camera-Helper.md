@@ -1,6 +1,6 @@
 CameraHelper by **Document Scanner** provides functionality of taking pictures either full or any card size. It shows a rectangle on  previewview in case of ID Card capture. Below are the full documentation of CameraHelper by Document Scanner.
 
-**Usage:**
+### Usage:
 ```
  val intent = Intent(mContext,CameraActivity::class.java)
  startActivity(intent)
