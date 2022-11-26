@@ -27,7 +27,7 @@ CameraActivity.setCameraListener(object :CameraListener{
 ```
 ### Setting Properties:
 
-1. This method is used to set Card size. There are three different sizes are already available but any one can pass a custom size e.g., ("1:1")
+1. This method is used to set Card size. There are three different sizes already available but any one can pass a custom size e.g., ("1:1")
 Default Sizes:
 ```
 CameraActivity.ID_CARD_SQUARE
