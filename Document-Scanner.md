@@ -2,7 +2,7 @@
 Document Scanner is a core component of the SDK and is super easy to implement.  Any junior level android developer can implement and make a professional app using True Scanner SDK in just a single day.
 This Document Scanner SDK is highly customizable and has high quality results. It is completely free to use it in your commercial projects but with limited services.
 
-## UsageUsage
+## Usage
 First get instance of the Document Scanner. It has builder pattern to get the object. Setting key field is optional. The key is only for pro users.
 **Note: You can initialize the instance using coroutine.**
 ```
