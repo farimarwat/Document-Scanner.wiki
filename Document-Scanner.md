@@ -46,4 +46,8 @@ This method takes five arguments. First is required and all others are optional.
 |  Original | Scanned  |
 | ------------ | ------------ |
 |  <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/document_original.jpeg"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/document_original.jpeg" width="50%" height="50%" /></a> | <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/document_scanned.png"> <img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/document_scanned.png" width="50%" height="50%" /> </a> |
+### Sample Black & White Mode:
+|  Original | Scanned  |
+| ------------ | ------------ |
+|  <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/bnw_original.jpeg"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/bnw_original.jpeg" width="50%" height="50%" /></a> | <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/bnw_scanned.png"> <img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/bnw_scanned.png" width="50%" height="50%" /> </a> |
 
