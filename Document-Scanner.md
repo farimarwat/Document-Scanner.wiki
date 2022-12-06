@@ -1,1 +1,37 @@
-Document Scanner is the core component of the Scanner SDK. Below is the complete details of its implementation
+# True Scanner / Document Scanner
+Document Scanner is a core component of the SDK and is super easy to implement.  Any junior level android developer can implement and make a professional app using True Scanner SDK in just a single day.
+This Document Scanner SDK is highly customizable and has high quality results. It is completely free to use it in your commercial projects but with limited services.
+
+## UsageUsage
+First get instance of the Document Scanner. It has builder pattern to get the object. Setting key field is optional. The key is only for pro users.
+**Note: You can initialize the instance using coroutine.**
+```
+private var mDocumentScanner: DocumentScanner = DocumentScanner.Builder(mContext)
+	// .setKey("your-license-key-goes-here-")
+   	 .build()
+```
+
+## Methods
+### Method 1: 
+``
+scanDocument(bitmap:Bitmap, mode:Int, blackpoints:Int, whitepoints:Int, ksize:Int)
+``
+### Example:
+```
+val bitmap = mDocumentScanner.scanDocument(
+            bitmap, DocumentScanner.MODE_BOOK
+     )
+```
+### Details:
+
+This method takes five arguments. First is required and all others are optional.
+**A. **One is the target bitmap.
+**B.** Second is mode. There are three available modes for this method. 
+1. **DocumentScanner.MODE_BOOK** (To scan and clean images of books, notes, transcripts etc.)
+2. **DocumentScanner.MODE_DOCUMENT** (To scan colored documents e.g., cards, certificates)
+3. **DocumentScanner.MODE_BLACKANDWHITE** (To get black and white copy).
+
+**C.** Black points to select by algorithm (0,255). 66 is default.
+**D. **White points to select by algorithm (0,255). 160 is default
+**E.** KSize is kernal size to select the region by algorithm. 51 is default.
+**Note: You can change and adjust all the arguments to get optimal result.**
