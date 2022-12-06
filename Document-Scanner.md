@@ -1,0 +1,1 @@
+Document Scanner is the core component of the Scanner SDK. Below is the complete details of its implementation
