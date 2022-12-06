@@ -31,7 +31,19 @@ This method takes five arguments. First is required and all others are optional.
 2. **DocumentScanner.MODE_DOCUMENT** (To scan colored documents e.g., cards, certificates)
 3. **DocumentScanner.MODE_BLACKANDWHITE** (To get black and white copy).
 
+
 **C.** Black points to select by algorithm (0,255). 66 is default.
 **D. **White points to select by algorithm (0,255). 160 is default
 **E.** KSize is kernal size to select the region by algorithm. 51 is default.
 **Note: You can change and adjust all the arguments to get optimal result.**
+
+### Sample Book Mode:
+|  Original | Scanned  |
+| ------------ | ------------ |
+|  <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/book_original.jpeg"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/book_original.jpeg" width="50%" height="50%" /></a> | <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/book_scanned.png"> <img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/book_scanned.png" width="50%" height="50%" /> </a> |
+
+### Sample Document Mode:
+|  Original | Scanned  |
+| ------------ | ------------ |
+|  <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/document_original.jpeg"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/document_original.jpeg" width="50%" height="50%" /></a> | <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/document_scanned.png"> <img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/document_scanned.png" width="50%" height="50%" /> </a> |
+
