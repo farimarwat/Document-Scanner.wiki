@@ -84,7 +84,7 @@ val bitmap =mDocumentScanner.beautify(bitmap)
 ### Details:
 This method increase color intensity of any page or document either colored or black N white.
 
-**Note: Beautify can be applied after scanning a document via method 1. It will enhance details of text and will improve the quality of a page or document **
+**Note: Beautify can be applied after method 1 to get a professional quality.**
 
 ### Sample:
 |  Original |Beautify   |
