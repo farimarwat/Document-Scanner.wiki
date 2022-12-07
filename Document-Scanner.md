@@ -72,3 +72,23 @@ This method is used to remove background designs from a document and give result
 |  <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/enhance_original.jpeg"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/enhance_original.jpeg" width="50%" height="50%"/></a> | <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/enhance_scanned.png"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/enhance_scanned.png" width="50%" height="50%"/></a>  |
 
 
+### Method 3:
+``
+beautify(bitmap: Bitmap)
+``
+
+### Example:
+```
+val bitmap =mDocumentScanner.beautify(bitmap)
+```
+### Details:
+This method increase color intensity of any page or document either colored or black N white.
+
+**Note: Beautify can be applied after scanning a document via method 1. It will enhance details of text and will improve the quality of a page or document **
+
+### Sample:
+|  Original |Beautify   |
+| ------------ | ------------ |
+|  <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/document_original.jpeg"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/document_original.jpeg" width="50%" height="50%"/></a> | <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/beautify.png"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/beautify.png" width="50%" height="50%"/></a>  |
+
+
