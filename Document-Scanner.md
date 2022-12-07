@@ -56,3 +56,19 @@ This method takes five arguments. First is required and all others are optional.
 | ------------ | ------------ |
 |  <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/bnw_original.jpeg"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/bnw_original.jpeg" width="50%" height="50%" /></a> | <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/bnw_scanned.png"> <img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/bnw_scanned.png" width="50%" height="50%" /> </a> |
 
+### Method 2:
+``
+enhanceText(bitmap:Bitmap)
+### Example:
+```
+val bitmap = mDocumentScanner.enhanceText(bitmap)
+```
+### Details:
+This method is used to remove background designs from a document and give result in simple gray format.
+
+### Sample:
+|  Original |Scanned   |
+| ------------ | ------------ |
+|  <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/enhance_original.jpeg"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/enhance_original.jpeg" width="50%" height="50%"/></a> | <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/enhance_scanned.png"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/enhance_scanned.png" width="50%" height="50%"/></a>  |
+
+
