@@ -25,7 +25,9 @@ val bitmap = mDocumentScanner.scanDocument(
 ### Details:
 
 This method takes five arguments. First is required and all others are optional.
-**A. **One is the target bitmap.
+
+**A.** One is the target bitmap.
+
 **B.** Second is mode. There are three available modes for this method. 
 1. **DocumentScanner.MODE_BOOK** (To scan and clean images of books, notes, transcripts etc.)
 2. **DocumentScanner.MODE_DOCUMENT** (To scan colored documents e.g., cards, certificates)
@@ -33,8 +35,11 @@ This method takes five arguments. First is required and all others are optional.
 
 
 **C.** Black points to select by algorithm (0,255). 66 is default.
-**D. **White points to select by algorithm (0,255). 160 is default
+
+**D.** White points to select by algorithm (0,255). 160 is default.
+
 **E.** KSize is kernal size to select the region by algorithm. 51 is default.
+
 **Note: You can change and adjust all the arguments to get optimal result.**
 
 ### Sample Book Mode:
