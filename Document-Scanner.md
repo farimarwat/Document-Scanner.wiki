@@ -92,3 +92,25 @@ This method increase color intensity of any page or document either colored or b
 |  <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/document_original.jpeg"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/document_original.jpeg" width="50%" height="50%"/></a> | <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/beautify.png"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/beautify.png" width="50%" height="50%"/></a>  |
 
 
+### Method 4:
+``
+deShadow(bitmap: Bitmap)
+``
+### Example:
+```
+val bitmap =mDocumentScanner.deShadow(bitmap)
+```
+### Details:
+This method is used to remove shadow from any document or page that can not be removed by method 1 (in all three modes). Deshedow removes all kind of gray or black shadow from either colored documents or black N white and gives high and professional quality.
+**Note: DeShadow method uses a complex algorithm and is expensive in context of time. It takes more time than other methods. So it is recommended to downsize image before scanning. **
+
+### Sample:
+|  Original |Deshadow   | Beautify after Deshadow|
+| ------------ | ------------ |------------ |
+|  <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/deshadow_original.jpeg"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/deshadow_original.jpeg" width="50%" height="50%"/></a> | <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/deshadow.png"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/deshadow.png" width="50%" height="50%"/></a>  |<a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/deshadowPlusbeautify.png"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/deshadowPlusbeautify.png" width="50%" height="50%"/></a>|
+
+
+
+
+
+
