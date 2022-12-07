@@ -111,6 +111,39 @@ This method is used to remove shadow from any document or page that can not be r
 |  <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/deshadow_original.jpeg"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/deshadow_original.jpeg" width="50%" height="50%"/></a> | <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/deshadow.png"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/deshadow.png" width="50%" height="50%"/></a>  |<a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/deshadowPlusbeautify.png"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/deshadowPlusbeautify.png" width="50%" height="50%"/></a>|
 
 
+### Method 5:
+``
+image_resize(bitmap: Bitmap,percentage:Float)
+``
+### Example:
+```
+val bitmap = mDocumentScanner.image_resize(bitmap ,0.5f)
+```
+### Details:
+This method takse two arguments one is the target image and second is percentage (0.1 to 1). For example if you want to downsize any image upto half of its width and height then 0.5 is considered. This is a native method (written in c++). Ratio is maintained during resize.
+
+### Method 6:
+``
+resize(imaged: Bitmap, maxWidth: Int, maxHeight: Int)
+``
+### Example:
+```
+val bitmap = DocumentScanner.resize(image,100,100)
+```
+### Details:
+This is yet another static method to resize any image providing its width and height. This will maintain its ratio as well.
+
+### Method 7:
+``
+rotate(image:Bitmap,degree:Float)
+``
+### Example:
+```
+val bitmap = DocumentScanner.rotate(image,90f)
+```
+### Details:
+This is a static method to rotate giving any degree.
+
 
 
 
