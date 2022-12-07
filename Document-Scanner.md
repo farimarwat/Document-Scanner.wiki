@@ -102,7 +102,8 @@ val bitmap =mDocumentScanner.deShadow(bitmap)
 ```
 ### Details:
 This method is used to remove shadow from any document or page that can not be removed by method 1 (in all three modes). Deshedow removes all kind of gray or black shadow from either colored documents or black N white and gives high and professional quality.
-**Note: DeShadow method uses a complex algorithm and is expensive in context of time. It takes more time than other methods. So it is recommended to downsize image before scanning. **
+
+**Note: DeShadow method uses a complex algorithm and is expensive in context of time. It takes more time than other methods. So it is recommended to downsize image before scanning.**
 
 ### Sample:
 |  Original |Deshadow   | Beautify after Deshadow|
