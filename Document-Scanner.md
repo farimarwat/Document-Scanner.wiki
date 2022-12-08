@@ -146,5 +146,29 @@ This is a static method to rotate giving any degree.
 
 
 
+### Method 8:
+``
+deblurText(bitmap:Bitmap, a:Int, b:Int)
+``
+### Example:
+```
+val bitmap = mDocumentScanner.deblurText(bitmap,a,b)
+```
+### Details:
+This method takes 3 arguments.
+1. Target bitmap
+2. a is used to controle white points in image. Range is (0-255)
+3. b is used to controle black points in image. Range is(0-255)
 
+Note: Use sliders to test a and b in one shot. Example:
+```
+binding.slidera.addOnChangeListener(Slider.OnChangeListener { _, value, fromUser ->
+            a = value.toInt()
+            mDocumentScanner.deblurText(bitmap,a,b)
+        })
+```
+### Sample:
+|  Original |DeBlured   |
+| ------------ | ------------ |
+|  <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/blur_original.jpeg"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/blur_original.jpeg" width="50%" height="50%"/></a> | <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/blur_scanned.png"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/scandocument/blur_scanned.png" width="50%" height="50%"/></a>  |
 
