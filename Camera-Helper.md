@@ -2,13 +2,17 @@ CameraHelper by **Document Scanner** provides functionality of taking pictures e
 
 <a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/camerahelper/camerahelper.png"><img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/camerahelper/camerahelper.png" width="30%" height="30%" /></a>
 
-### Usage:
+## Implementation
+```
+implementation 'io.github.farimarwat.camerahelper:1.0'
+```
+## Usage:
 ```
  val intent = Intent(mContext,CameraActivity::class.java)
  startActivity(intent)
 ```
 
-### Getting Result:
+## Getting Result:
 Set a Camera listener and get resulted bitmaps
 ```
 CameraActivity.setCameraListener(object :CameraListener{
@@ -27,7 +31,7 @@ CameraActivity.setCameraListener(object :CameraListener{
         Timber.e("Error: ${error}")
     } })
 ```
-### Setting Properties:
+## Setting Properties:
 
 1. This method is used to set Card size. There are three different sizes already available but any one can pass a custom size e.g., ("1:1")
 Default Sizes:
