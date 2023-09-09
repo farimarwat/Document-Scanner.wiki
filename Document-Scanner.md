@@ -12,14 +12,14 @@ First get instance of the Document Scanner. It has builder pattern to get the ob
 **Note: You can initialize the instance using coroutine.**
 ```
 private var mDocumentScanner: DocumentScanner = DocumentScanner.Builder(mContext)
-	// .setKey("your-license-key-goes-here-")
+	
    	 .build()
 ```
 
 ## Methods
 ### Method 1: 
 ``
-scanDocument(bitmap:Bitmap, mode:Int, blackpoints:Int, whitepoints:Int, ksize:Int)
+scanDocument(bitmap:Bitmap, mode:Int, blackpoints:Int, whitepoints:Int, ksize:Int,DocumentScanner.MODE_BOOK)
 ``
 ### Example:
 ```
