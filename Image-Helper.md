@@ -1,6 +1,10 @@
 ImageHelper is an extension for Document Scanner SDK to edit image with super easy method.
 Add signature, stickers etc
 
+<a href="https://github.com/farimarwat/Document-Scanner/blob/main/images/imagehelper/imageeditor.png">
+<img src="https://github.com/farimarwat/Document-Scanner/blob/main/images/imagehelper/imageeditor.png" width="30%"/>
+</a>
+
 ## Implementation
 ```
 implementation 'io.github.farimarwat:imagehelper:1.0'
