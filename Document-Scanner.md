@@ -4,7 +4,7 @@ This Document Scanner SDK is highly customizable and has high quality results. I
 
 ## Implementation
 ```
-implementation 'io.github.farimarwat:documentscanner:1.0'
+implementation 'io.github.farimarwat:documentscanner:1.1'
 ```
 
 ## Usage
