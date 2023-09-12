@@ -3,8 +3,8 @@ Add signature, stickers etc
 
 ## Implementation
 ```
+implementation 'io.github.farimarwat:imagehelper:1.0'
 ```
-
 ## Usage
 
 ### Step 1: Prepare launcheractivity for result
@@ -38,5 +38,10 @@ intent.data = uri
 mLauncherEditImage.launch(intent)
 ```
 
+## Actions
+When activity for image editing is opened, you may found three actions to perform.
+* Add (to add a sticker)
+* Save (to save the image/done editing)
+* Clear (to clear signature only. It will clear signature drawn by finger) 
 
 
